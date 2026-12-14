@@ -11,6 +11,7 @@ AI와 대화하면서 유튜브 쇼츠·가로 영상을 만드는 데스크톱 
 | 맥 (M1 이후, 애플 칩) | `BetaStudio-…-mac-arm64.dmg` |
 | 맥 (인텔) | `BetaStudio-…-mac-intel.dmg` |
 | Windows 10 · 11 | `BetaStudio-Setup-…-windows.exe` |
+| Windows — 위 파일이 막힐 때 | `BetaStudio-…-windows-zip.zip` |
 
 ## 설치
 
@@ -19,6 +20,9 @@ AI와 대화하면서 유튜브 쇼츠·가로 영상을 만드는 데스크톱 
 
 **Windows** — exe 를 두 번 누릅니다.
 "Windows의 PC 보호" 파란 창이 뜨면: **추가 정보** → **실행**.
+
+**Windows 에서 "스마트 앱 컨트롤이 차단했습니다"가 뜰 때** — 서명이 없는 앱이라 Windows 11 의 보호 기능이 막은 것입니다. 보호를 끄지 말고 ZIP 을 쓰세요:
+`…-windows-zip.zip` 을 받아 오른쪽 클릭 → **압축 풀기** → 폴더 안의 **시작하기.bat** 을 두 번 누릅니다. 같은 제작 화면이 브라우저에 뜹니다.
 
 ## 처음 켜면
 
