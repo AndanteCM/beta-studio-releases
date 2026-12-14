@@ -4,7 +4,7 @@ AI와 대화하면서 유튜브 쇼츠·가로 영상을 만드는 데스크톱 
 
 ## 받기
 
-**[최신 버전 받기 → Releases](https://github.com/AndanteCM/beta-studio-releases/releases/latest)**
+**[받으러 가기 → Releases](https://github.com/AndanteCM/beta-studio-releases/releases)**
 
 | 컴퓨터 | 받을 파일 |
 |---|---|
