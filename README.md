@@ -9,13 +9,13 @@ AI와 대화하면서 유튜브 쇼츠·가로 영상을 만드는 데스크톱 
 | 컴퓨터 | 받을 파일 |
 |---|---|
 | 맥 (M1 이후, 애플 칩) | `BetaStudio-…-mac-arm64.dmg` |
-| 맥 (인텔) | `BetaStudio-…-mac-intel.dmg` |
-| Windows 10 · 11 | `BetaStudio-Setup-…-windows.exe` |
+| 맥 (인텔) | `BetaStudio-…-mac-x64.dmg` |
+| Windows 10 · 11 (시험 중 — [2.2.2](https://github.com/AndanteCM/beta-studio-releases/releases/tag/v2.2.2)) | `BetaStudio-Setup-…-windows.exe` |
 | Windows — 위 파일이 막힐 때 | `BetaStudio-…-windows-zip.zip` |
 
 ## 설치
 
-**맥** — dmg 를 열고 Beta Studio 를 응용 프로그램 폴더로 끌어 놓습니다. Apple 공증을 받은 앱이라 그대로 열립니다 (2.2.3 부터).
+**맥** — dmg 를 열고 Beta Studio 를 응용 프로그램 폴더로 끌어 놓습니다. Apple 공증을 받은 앱이라 그대로 열립니다. 새 버전이 나오면 앱이 알려 줍니다 (2.2.4 부터).
 
 **Windows** — exe 를 두 번 누릅니다.
 "Windows의 PC 보호" 파란 창이 뜨면: **추가 정보** → **실행**.
