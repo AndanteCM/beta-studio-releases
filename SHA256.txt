@@ -1,4 +1,2 @@
-765b9e11d4cf0011feac111cb30ca088d84e874ce859156fea80cd58a8edf57d  BetaStudio-2.2.2-mac-arm64.dmg
-a8046fda11b3e7a106d4f1f5107db6de54d1af8cca6622b645c7dc7ef1e83307  BetaStudio-2.2.2-mac-intel.dmg
-f46b37f5cb8f8f0b36239211c7f3f8bc6b6e3b6e35ae505cd072d6792605fcb7  BetaStudio-2.2.2-windows-zip.zip
-8b1dddc2a871c2d3222cd75ff45545c75f6dcfb37d47e499d2fd37e150f328ac  BetaStudio-Setup-2.2.2-windows.exe
+db6ca33e1eab095f93d504add3f83ed0ae16ba90aef808e6e97b11dbbba86496  BetaStudio-2.2.3-mac-arm64.dmg
+d0dfabb54eca29634947402bb6047faa7976553c3969feb10611386f6fea02d9  BetaStudio-2.2.3-mac-intel.dmg
